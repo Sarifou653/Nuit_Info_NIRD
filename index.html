@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIRD - Le Village Numérique Résistant</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Bouclier principal -->
+                    <path d="M60 10 L20 25 L20 55 Q20 75 30 85 Q40 95 60 100 Q80 95 90 85 Q100 75 100 55 L100 25 Z" 
+                          fill="url(#shieldGradient)" stroke="#4CAF50" stroke-width="2"/>
+                    <!-- Circuit numérique (Inclusif) -->
+                    <circle cx="40" cy="40" r="4" fill="#4CAF50"/>
+                    <circle cx="80" cy="40" r="4" fill="#4CAF50"/>
+                    <circle cx="60" cy="60" r="4" fill="#4CAF50"/>
+                    <line x1="40" y1="40" x2="60" y2="60" stroke="#4CAF50" stroke-width="2"/>
+                    <line x1="80" y1="40" x2="60" y2="60" stroke="#4CAF50" stroke-width="2"/>
+                    <!-- Feuille (Responsable) -->
+                    <path d="M60 70 Q55 65 50 70 Q55 75 60 80 Q65 75 70 70 Q65 65 60 70" 
+                          fill="#4CAF50" opacity="0.8"/>
+                    <!-- Flèche circulaire (Durable) -->
+                    <path d="M60 50 L65 45 L65 50 L70 50 L70 55 L65 55 L65 60 Z" 
+                          fill="#F57C00" opacity="0.9"/>
+                    <circle cx="60" cy="55" r="8" fill="none" stroke="#F57C00" stroke-width="1.5" 
+                            stroke-dasharray="2 2" opacity="0.6"/>
+                    <!-- Définition du gradient -->
+                    <defs>
+                        <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#2E7D32;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1976D2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">NIRD</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#histoire" class="nav-link">L'Histoire</a></li>
+                <li><a href="#defis" class="nav-link">Défis</a></li>
+                <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#communaute" class="nav-link">Communauté</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Hero / Accueil -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <svg class="badge-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 5 L8 10 L8 20 Q8 25 12 28 Q16 31 20 32 Q24 31 28 28 Q32 25 32 20 L32 10 Z" 
+                          fill="white" opacity="0.3"/>
+                    <circle cx="15" cy="15" r="1.5" fill="white"/>
+                    <circle cx="25" cy="15" r="1.5" fill="white"/>
+                    <circle cx="20" cy="20" r="1.5" fill="white"/>
+                    <line x1="15" y1="15" x2="20" y2="20" stroke="white" stroke-width="1"/>
+                    <line x1="25" y1="15" x2="20" y2="20" stroke="white" stroke-width="1"/>
+                </svg>
+                Le Village Numérique Résistant
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">David contre Goliath</span>
+                <span class="title-line">Astérix contre l'Empire numérique</span>
+            </h1>
+            <p class="hero-description">
+                À l'heure où la fin du support de Windows 10 met en évidence la dépendance structurelle aux Big Tech, 
+                les établissements scolaires peuvent devenir un <strong>village résistant, ingénieux, autonome et créatif</strong>.
+            </p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('histoire')">
+                    Découvrir l'aventure
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('defis')">
+                    Commencer les défis
+                </button>
+            </div>
+        </div>
+        <div class="hero-illustration">
+            <div class="village-scene">
+                <div class="village-house">🏠</div>
+                <div class="village-house">🏠</div>
+                <div class="village-house">🏠</div>
+                <div class="shield">
+                    <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M40 10 L15 20 L15 40 Q15 50 20 55 Q25 60 40 65 Q55 60 60 55 Q65 50 65 40 L65 20 Z" 
+                              fill="url(#shieldGradientHero)" stroke="#4CAF50" stroke-width="2"/>
+                        <circle cx="30" cy="30" r="3" fill="#4CAF50"/>
+                        <circle cx="50" cy="30" r="3" fill="#4CAF50"/>
+                        <circle cx="40" cy="45" r="3" fill="#4CAF50"/>
+                        <line x1="30" y1="30" x2="40" y2="45" stroke="#4CAF50" stroke-width="2"/>
+                        <line x1="50" y1="30" x2="40" y2="45" stroke="#4CAF50" stroke-width="2"/>
+                        <defs>
+                            <linearGradient id="shieldGradientHero" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.3" />
+                                <stop offset="100%" style="stop-color:#1976D2;stop-opacity:0.3" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Histoire / Problématique -->
+    <section id="histoire" class="story-section">
+        <div class="container">
+            <h2 class="section-title">L'Empire Numérique vs Le Village</h2>
+            <div class="story-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon empire">👑</div>
+                    <div class="timeline-content">
+                        <h3>L'Empire Numérique</h3>
+                        <div class="problems-grid">
+                            <div class="problem-card">
+                                <div class="problem-icon">💸</div>
+                                <h4>Licences coûteuses</h4>
+                                <p>Abonnements qui s'accumulent et pèsent sur les budgets</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">🗑️</div>
+                                <h4>Obsolescence programmée</h4>
+                                <p>Matériel rendu obsolète alors qu'il fonctionne encore</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">🌍</div>
+                                <h4>Données hors UE</h4>
+                                <p>Stockage de données dans des serveurs à l'étranger</p>
+                            </div>
+                            <div class="problem-card">
+                                <div class="problem-icon">🔒</div>
+                                <h4>Écosystèmes fermés</h4>
+                                <p>Dépendance à des solutions propriétaires verrouillées</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon village">
+                        <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M30 5 L10 12 L10 28 Q10 38 15 43 Q20 48 30 50 Q40 48 45 43 Q50 38 50 28 L50 12 Z" 
+                                  fill="url(#shieldGradientTimeline)" stroke="white" stroke-width="2"/>
+                            <circle cx="22" cy="22" r="2" fill="white"/>
+                            <circle cx="38" cy="22" r="2" fill="white"/>
+                            <circle cx="30" cy="32" r="2" fill="white"/>
+                            <line x1="22" y1="22" x2="30" y2="32" stroke="white" stroke-width="1.5"/>
+                            <line x1="38" y1="22" x2="30" y2="32" stroke="white" stroke-width="1.5"/>
+                            <defs>
+                                <linearGradient id="shieldGradientTimeline" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Le Village Résistant NIRD</h3>
+                        <p class="intro-text">
+                            Face à ce Goliath numérique, l'École peut devenir un <strong>village résistant</strong>, 
+                            ingénieux, autonome et créatif, à l'image du célèbre village d'Astérix.
+                        </p>
+                        <div class="nird-pillars">
+                            <div class="pillar-card">
+                                <div class="pillar-icon">🤝</div>
+                                <h4>Inclusif</h4>
+                                <p>Un numérique accessible à tous, sans exclusion</p>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-icon">🌱</div>
+                                <h4>Responsable</h4>
+                                <p>Respectueux de l'environnement et éthique</p>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-icon">♻️</div>
+                                <h4>Durable</h4>
+                                <p>Solutions pérennes qui résistent au temps</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Défis Interactifs avec Gamification Narrative -->
+    <section id="defis" class="challenges-section">
+        <div class="container">
+            <h2 class="section-title">Défis du Village Résistant</h2>
+            <p class="section-subtitle">Aidez votre établissement à vaincre l'Empire Numérique - Progressez dans votre transition NIRD</p>
+            
+            <div class="challenge-container">
+                <!-- Système de résistance -->
+                <div class="resistance-system">
+                    <div class="resistance-meter">
+                        <div class="meter-label">Niveau de Résistance</div>
+                        <div class="meter-bar">
+                            <div class="meter-fill" id="resistanceFill" style="width: 0%"></div>
+                        </div>
+                        <div class="meter-level" id="resistanceLevel">Novice 🐜</div>
+                    </div>
+                </div>
+
+                <!-- Mode de jeu -->
+                <div class="game-mode-selector">
+                    <button class="mode-btn active" onclick="switchGameMode('enigmes')">
+                        <span class="mode-icon">🧩</span>
+                        <span>Énigmes</span>
+                    </button>
+                    <button class="mode-btn" onclick="switchGameMode('scenarios')">
+                        <span class="mode-icon">🎬</span>
+                        <span>Scénarios</span>
+                    </button>
+                    <button class="mode-btn" onclick="switchGameMode('quiz')">
+                        <span class="mode-icon">❓</span>
+                        <span>Quiz</span>
+                    </button>
+                </div>
+
+                <!-- Énigmes Interactives -->
+                <div id="enigmesContainer" class="game-content active">
+                    <div class="enigma-card" id="enigmaDisplay">
+                        <!-- Injecté par JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Scénarios de Choix -->
+                <div id="scenariosContainer" class="game-content">
+                    <div class="scenario-card" id="scenarioDisplay">
+                        <!-- Injecté par JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Quiz Classique -->
+                <div id="quizContainer" class="game-content">
+                    <div class="challenge-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <p class="progress-text">Score: <span id="score">0</span>/<span id="totalScore">0</span></p>
+                    </div>
+                    <div class="challenge-quiz" id="quizContent">
+                        <!-- Questions injectées par JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Résultats -->
+                <div class="challenge-result" id="resultContainer" style="display: none;">
+                    <div class="result-content">
+                        <div class="result-icon" id="resultIcon">🎉</div>
+                        <h3 id="resultTitle">Bravo !</h3>
+                        <p id="resultText"></p>
+                        <div class="result-badges" id="resultBadges"></div>
+                        <button class="btn btn-primary" onclick="resetGame()">Continuer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Roadmap Interactive -->
+    <section id="roadmap" class="roadmap-section">
+        <div class="container">
+            <h2 class="section-title">Votre Chemin vers la Résistance</h2>
+            <p class="section-subtitle">Comment passer progressivement à un numérique inclusif, responsable et durable</p>
+            
+            <div class="roadmap-timeline">
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">1</div>
+                    <div class="stage-content">
+                        <h3>📊 Audit Numérique</h3>
+                        <p class="stage-duration">Semaines 1-2</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Inventorier le matériel existant</li>
+                                <li>Identifier les logiciels obsolètes</li>
+                                <li>Analyser les dépendances actuelles</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">2</div>
+                    <div class="stage-content">
+                        <h3>🌱 Formation et Sensibilisation</h3>
+                        <p class="stage-duration">Semaines 3-4</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Sensibiliser à la sobriété numérique</li>
+                                <li>Former aux logiciels libres</li>
+                                <li>Mobiliser les acteurs clés</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">3</div>
+                    <div class="stage-content">
+                        <h3>🐧 Test Linux et Solutions Libres</h3>
+                        <p class="stage-duration">Semaines 5-6</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Déployer Linux sur machines de test</li>
+                                <li>Évaluer les alternatives libres</li>
+                                <li>Recueillir les retours d'expérience</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">4</div>
+                    <div class="stage-content">
+                        <h3>♻️ Réemploi et Reconditionnement</h3>
+                        <p class="stage-duration">Semaines 7-8</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Redynamiser les anciens ordinateurs</li>
+                                <li>Mettre en place un circuit de réemploi</li>
+                                <li>Réduire les déchets électroniques</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">5</div>
+                    <div class="stage-content">
+                        <h3>🤝 Collaboration et Mutualisation</h3>
+                        <p class="stage-duration">Semaines 9-10</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Rejoindre la communauté NIRD</li>
+                                <li>Partager les expériences sur la Forge</li>
+                                <li>Collaborer avec d'autres établissements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-stage" onclick="toggleStage(this)">
+                    <div class="stage-number">6</div>
+                    <div class="stage-content">
+                        <h3>🏆 Transition Complète</h3>
+                        <p class="stage-duration">Semaines 11+</p>
+                        <div class="stage-details">
+                            <ul>
+                                <li>Déploiement à grande échelle</li>
+                                <li>Autonomie technologique atteinte</li>
+                                <li>Modèle reproductible et durable</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Solutions -->
+    <section id="solutions" class="solutions-section">
+        <div class="container">
+            <h2 class="section-title">Les Armes du Village</h2>
+            <p class="section-subtitle">Découvrez les solutions NIRD pour votre établissement</p>
+            
+            <div class="solutions-grid">
+                <div class="solution-card" data-solution="linux">
+                    <div class="solution-icon">🐧</div>
+                    <h3>Linux contre l'obsolescence</h3>
+                    <p>Réutilisez vos anciens ordinateurs avec des systèmes d'exploitation libres</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Compatible avec du matériel ancien</li>
+                            <li>✅ Gratuit et libre</li>
+                            <li>✅ Sécurisé et performant</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-solution="reemploi">
+                    <div class="solution-icon">♻️</div>
+                    <h3>Réemploi et reconditionnement</h3>
+                    <p>Donnez une seconde vie au matériel existant</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Réduction des déchets électroniques</li>
+                            <li>✅ Économies budgétaires</li>
+                            <li>✅ Impact environnemental positif</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-solution="libre">
+                    <div class="solution-icon">🔓</div>
+                    <h3>Logiciels libres</h3>
+                    <p>Utilisez des alternatives libres aux solutions propriétaires</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Pas de coûts de licence</li>
+                            <li>✅ Liberté d'utilisation</li>
+                            <li>✅ Communauté active</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-solution="sobriete">
+                    <div class="solution-icon">🌿</div>
+                    <h3>Sobriété numérique</h3>
+                    <p>Adoptez des pratiques numériques plus responsables</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Réduction de la consommation énergétique</li>
+                            <li>✅ Sensibilisation des équipes</li>
+                            <li>✅ Impact écologique réduit</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-solution="communs">
+                    <div class="solution-icon">🤝</div>
+                    <h3>Mutualisation des ressources</h3>
+                    <p>Partagez et co-construisez via la Forge des communs</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Partage d'expériences</li>
+                            <li>✅ Outils collaboratifs</li>
+                            <li>✅ Communauté solidaire</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-solution="local">
+                    <div class="solution-icon">🏠</div>
+                    <h3>Solutions locales</h3>
+                    <p>Développez des solutions numériques locales et autonomes</p>
+                    <div class="solution-details">
+                        <ul>
+                            <li>✅ Données hébergées en UE</li>
+                            <li>✅ Autonomie technologique</li>
+                            <li>✅ Souveraineté numérique</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="simulation-container">
+                <h3>Simulateur d'Économies</h3>
+                <p>Calculez les économies potentielles de votre établissement</p>
+                <div class="simulation-form">
+                    <div class="form-group">
+                        <label for="nbEleves">Nombre d'élèves</label>
+                        <input type="number" id="nbEleves" min="0" value="500" oninput="calculateSavings()">
+                    </div>
+                    <div class="form-group">
+                        <label for="nbOrdinateurs">Nombre d'ordinateurs</label>
+                        <input type="number" id="nbOrdinateurs" min="0" value="100" oninput="calculateSavings()">
+                    </div>
+                    <div class="simulation-result">
+                        <div class="saving-item">
+                            <span class="saving-label">Économies annuelles (licences)</span>
+                            <span class="saving-value" id="savingLicenses">0 €</span>
+                        </div>
+                        <div class="saving-item">
+                            <span class="saving-label">Ordinateurs réutilisés</span>
+                            <span class="saving-value" id="savingHardware">0</span>
+                        </div>
+                        <div class="saving-item total">
+                            <span class="saving-label">Impact total estimé</span>
+                            <span class="saving-value" id="savingTotal">0 €</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Communauté avec Activités Détaillées -->
+    <section id="communaute" class="community-section">
+        <div class="container">
+            <h2 class="section-title">Rejoignez le Village</h2>
+            <p class="section-subtitle">La communauté NIRD - Une initiative d'en bas pour changer la situation</p>
+            
+            <!-- Piliers de NIRD détaillés -->
+            <div class="nird-pillars-detailed">
+                <div class="pillar-detail">
+                    <div class="pillar-icon-large">🤝</div>
+                    <h3>Inclusif</h3>
+                    <p>Un numérique accessible à tous, sans exclusion ni fracture numérique. Chacun, quel que soit son niveau technique, peut participer à la transition.</p>
+                </div>
+                <div class="pillar-detail">
+                    <div class="pillar-icon-large">🌱</div>
+                    <h3>Responsable</h3>
+                    <p>Respectueux de l'environnement, de la vie privée et des données. Un numérique éthique qui place l'humain au centre.</p>
+                </div>
+                <div class="pillar-detail">
+                    <div class="pillar-icon-large">♻️</div>
+                    <h3>Durable</h3>
+                    <p>Solutions pérennes qui résistent au temps, indépendantes des logiques commerciales des Big Tech.</p>
+                </div>
+            </div>
+
+            <!-- Activités principales -->
+            <div class="activities-section">
+                <h3 class="activities-title">Les 6 Activités Principales de NIRD</h3>
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <div class="activity-icon">📚</div>
+                        <h4>Sensibiliser à la Sobriété Numérique</h4>
+                        <p>Former les équipes éducatives et les élèves aux pratiques numériques plus responsables et moins consommatrices.</p>
+                        <ul>
+                            <li>Réduire la consommation énergétique</li>
+                            <li>Limiter l'e-waste</li>
+                            <li>Adopter des pratiques éco-citoyennes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">♻️</div>
+                        <h4>Encourager Réemploi et Reconditionnement</h4>
+                        <p>Donner une seconde vie au matériel existant plutôt que de le jeter.</p>
+                        <ul>
+                            <li>Valoriser le matériel fonctionnel</li>
+                            <li>Réduire les coûts d'équipement</li>
+                            <li>Diminuer l'impact environnemental</li>
+                        </ul>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon">🐧</div>
+                        <h4>Promouvoir Linux et Logiciels Libres</h4>
+                        <p>Lutter contre l'obsolescence programmée en utilisant des systèmes d'exploitation libres.</p>
+                        <ul>
+                            <li>Compatibilité avec ancien matériel</li>
+                            <li>Pas de licences coûteuses</li>
+                            <li>Transparence et contrôle total</li>
+                        </ul>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon">🔗</div>
+                        <h4>Mutualiser via la Forge des Communs</h4>
+                        <p>Partager les ressources, outils et expériences via une plateforme collaborative.</p>
+                        <ul>
+                            <li>Partage de bonnes pratiques</li>
+                            <li>Outils open-source mutualisés</li>
+                            <li>Communauté solidaire</li>
+                        </ul>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon">🌍</div>
+                        <h4>Accompagner la Transition Numérique</h4>
+                        <p>Soutenir les établissements et collectivités vers une transition écoresponsable.</p>
+                        <ul>
+                            <li>Accompagnement personnalisé</li>
+                            <li>Audit et recommandations</li>
+                            <li>Formation continue</li>
+                        </ul>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="activity-icon">🏗️</div>
+                        <h4>Co-construire des Solutions Locales</h4>
+                        <p>Développer ensemble des solutions numériques ouvertes, autonomes et adaptées aux besoins locaux.</p>
+                        <ul>
+                            <li>Solutions sur mesure</li>
+                            <li>Souveraineté numérique</li>
+                            <li>Données hébergées en UE</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="community-content">
+                <div class="community-info">
+                    <h3>Qui sommes-nous ?</h3>
+                    <p>
+                        La démarche NIRD est portée par un <strong>collectif enseignant</strong> de la Forge des communs numériques éducatifs, 
+                        projet soutenu par la Direction du numérique pour l'éducation.
+                    </p>
+                    <p>
+                        C'est une <strong>initiative d'en bas</strong> qui cherche à montrer en haut qu'il y a urgence à agir 
+                        pour changer la situation.
+                    </p>
+                    
+                    <h4>Les Acteurs du Projet</h4>
+                    <div class="actors-cards">
+                        <div class="actor-card">
+                            <div class="actor-emoji">👨‍🎓</div>
+                            <h5>Élèves & Éco-délégués</h5>
+                            <p>Acteurs clés de la sensibilisation et de la transition</p>
+                        </div>
+                        <div class="actor-card">
+                            <div class="actor-emoji">👩‍🏫</div>
+                            <h5>Enseignants</h5>
+                            <p>Pédagogues et adoptants des nouvelles pratiques</p>
+                        </div>
+                        <div class="actor-card">
+                            <div class="actor-emoji">🏫</div>
+                            <h5>Directions d'établissements</h5>
+                            <p>Décideurs et stratèges de la transition</p>
+                        </div>
+                        <div class="actor-card">
+                            <div class="actor-emoji">💻</div>
+                            <h5>Techniciens & Administrateurs</h5>
+                            <p>Experts en mise en œuvre technique</p>
+                        </div>
+                        <div class="actor-card">
+                            <div class="actor-emoji">🤝</div>
+                            <h5>Associations Partenaires</h5>
+                            <p>Soutien et ressources communautaires</p>
+                        </div>
+                        <div class="actor-card">
+                            <div class="actor-emoji">🏛️</div>
+                            <h5>Collectivités & Ministère</h5>
+                            <p>Soutien politique et budgétaire</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="community-resources">
+                    <h3>Ressources et Témoignages</h3>
+                    <div class="testimonials">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">"Linux, c'est facile!"</div>
+                            <p class="testimonial-author">Élèves du lycée Carnot</p>
+                            <p class="testimonial-description">Vidéo d'intervention des élèves montrant comment maîtriser Linux</p>
+                            <a href="https://tube-numerique-educatif.apps.education.fr/w/3LXem3XK4asbwZa5R1qGkW" target="_blank" class="btn btn-small">Voir (5 min)</a>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">Le projet NIRD présenté par les élèves du lycée Carnot</div>
+                            <p class="testimonial-author">Retour d'expérience du lycée Carnot</p>
+                            <p class="testimonial-description">Comment un lycée a mis en place la démarche NIRD avec succès</p>
+                            <a href="https://tube-numerique-educatif.apps.education.fr/w/pZCnzPKTYX2iF38Qh4ZGmq" target="_blank" class="btn btn-small">Voir (4 min)</a>
+                        </div>
+                    </div>
+
+                    <h4>En savoir plus</h4>
+                    <div class="resources-grid">
+                        <a href="https://nird.forge.apps.education.fr/" target="_blank" class="resource-card">
+                            <div class="resource-icon">🌐</div>
+                            <h4>Site officiel NIRD</h4>
+                            <p>Découvrez toutes les ressources et actualités</p>
+                        </a>
+                        <a href="https://www.cafepedagogique.net/2025/04/27/bruay-labuissiere-voyage-au-centre-du-libre-educatif/" target="_blank" class="resource-card">
+                            <div class="resource-icon">📰</div>
+                            <h4>Article du Café Pédagogique</h4>
+                            <p>Bruay-la-Buissière au centre du libre éducatif</p>
+                        </a>
+                        <a href="https://video.echirolles.fr/w/hVykGUtRZqRen6eiutqRvQ" target="_blank" class="resource-card">
+                            <div class="resource-icon">📹</div>
+                            <h4>Windows 11 : l'alternative libre</h4>
+                            <p>Reportage France 3 Alpes (2 min)</p>
+                        </a>
+                        <a href="https://www.radiofrance.fr/franceinter/podcasts/le-grand-reportage-de-france-inter/le-grand-reportage-du-mardi-14-octobre-2025-4136495" target="_blank" class="resource-card">
+                            <div class="resource-icon">🎧</div>
+                            <h4>Le logiciel libre comme solution</h4>
+                            <p>Grand reportage France Inter (4 min)</p>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=76T8oubek-c" target="_blank" class="resource-card">
+                            <div class="resource-icon">📺</div>
+                            <h4>L'État obligé de jeter des ordinateurs ?</h4>
+                            <p>Reportage France Info (3 min)</p>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=S6GLqkhykmA" target="_blank" class="resource-card">
+                            <div class="resource-icon">♻️</div>
+                            <h4>L'Ordinateur Obsolète</h4>
+                            <p>Courte vidéo Back Market (1 min)</p>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="community-cta">
+                    <h3>Prêt à rejoindre la résistance ?</h3>
+                    <p>Commencez votre transition vers un numérique inclusif, responsable et durable</p>
+                    <div class="cta-buttons">
+                        <a href="https://nird.forge.apps.education.fr/" target="_blank" class="btn btn-primary">
+                            Visiter le site NIRD
+                        </a>
+                        <button class="btn btn-secondary" onclick="scrollToSection('solutions')">
+                            Découvrir les solutions
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>NIRD</h4>
+                    <p>Numérique Inclusif, Responsable et Durable</p>
+                    <p class="license">Sous licence libre - Développé par Mr Bots pour la Nuit de l'Info 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="https://nird.forge.apps.education.fr/" target="_blank">Site officiel NIRD</a></li>
+                        <li><a href="https://forge.apps.education.fr/" target="_blank">Forge des communs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>À propos</h4>
+                    <p>Application créée par <strong>Mr Bots</strong> dans le cadre de la Nuit de l'Info 2025</p>
+                    <p>Thème : Le Village Numérique Résistant</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mr Bots - NIRD - Tous droits réservés (licence libre)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
